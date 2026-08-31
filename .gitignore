@@ -1,0 +1,28 @@
+# Dependency directories
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+frontend/my-app/node_modules/
+
+# Local databases and locks
+backend/swapiy.db
+backend/swapiy.db-journal
+*.db
+*.db-journal
+
+# Environment variables / secrets
+.env
+backend/.env
+
+# Uploads / user media (except the default placeholder)
+backend/uploads/*
+!backend/uploads/placeholder.png
+
+# System files
+.DS_Store
+Thumbs.db
+.gemini/
+
+# Build outputs
+dist/
+build/
